@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zyoin Group | Lyzr Deep Search Talent Intelligence</title>
+  <style>
+    :root{
+      --bg:#070a13;--panel:#0d1424;--panel2:#101d34;--ink:#f4f8ff;--muted:#aab7cc;--line:rgba(255,255,255,.13);
+      --cyan:#6ee7ff;--green:#90f0b2;--gold:#ffd166;--pink:#ff91d0;--violet:#bda5ff;--red:#ff9b9b;--blue:#86b7ff;
+    }
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:radial-gradient(circle at 8% 0%,rgba(110,231,255,.20),transparent 28%),radial-gradient(circle at 95% 4%,rgba(189,165,255,.20),transparent 28%),radial-gradient(circle at 50% 105%,rgba(144,240,178,.10),transparent 35%),linear-gradient(180deg,#070a13 0%,#08101d 56%,#04070d 100%);line-height:1.55}
+    .wrap{max-width:1280px;margin:0 auto;padding:40px 22px 84px}
+    .hero,.card,.callout,.table-wrap,.accordion-item{background:linear-gradient(135deg,rgba(13,20,36,.96),rgba(16,29,52,.86));border:1px solid var(--line);border-radius:28px;box-shadow:0 24px 80px rgba(0,0,0,.30)}
+    .hero{padding:38px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;right:-110px;top:-110px;width:330px;height:330px;border-radius:50%;background:rgba(110,231,255,.13);filter:blur(8px)}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border-radius:999px;border:1px solid rgba(110,231,255,.35);background:rgba(110,231,255,.08);color:var(--cyan);font-size:13px;font-weight:900;letter-spacing:.04em}
+    h1{font-size:clamp(34px,5vw,66px);line-height:1.02;margin:18px 0 14px;letter-spacing:-.06em}h2{font-size:30px;letter-spacing:-.035em;margin:44px 0 16px}h3{font-size:21px;letter-spacing:-.02em;margin:0 0 10px}p{color:var(--muted);font-size:16px;margin:0 0 12px}.hero p{max-width:1000px;font-size:18px}strong{color:var(--ink)}
+    .grid{display:grid;gap:16px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.card{padding:20px}.label{font-size:12px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);margin-bottom:6px}.metric{font-size:28px;font-weight:950;letter-spacing:-.045em}
+    .pill{display:inline-block;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.065);border:1px solid var(--line);color:var(--ink);font-size:12px;margin:3px 6px 3px 0}.good{color:var(--green)}.mid{color:var(--gold)}.stretch{color:var(--pink)}.risk{color:var(--red)}.blue{color:var(--cyan)}.violet{color:var(--violet)}
+    .callout{padding:20px;border-left:4px solid var(--cyan)}.toolbar{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 18px}.filter-btn{appearance:none;border:none;cursor:pointer;padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--ink);font-weight:850}.filter-btn.active{background:rgba(110,231,255,.14);border-color:rgba(110,231,255,.35);color:var(--cyan)}
+    .table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:1180px}th,td{text-align:left;vertical-align:top;padding:14px 13px;border-bottom:1px solid var(--line)}th{background:rgba(255,255,255,.035);font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}td{font-size:14px;color:var(--muted)}td strong{font-size:15px;color:var(--ink)}.score{display:inline-block;min-width:84px;text-align:center;padding:4px 8px;border-radius:999px;font-size:12px;font-weight:900;border:1px solid var(--line)}.s-high{background:rgba(144,240,178,.13);color:var(--green)}.s-med{background:rgba(255,209,102,.13);color:var(--gold)}.s-low{background:rgba(255,145,208,.13);color:var(--pink)}.s-blue{background:rgba(110,231,255,.13);color:var(--cyan)}.company-row.hidden{display:none}
+    .accordion{display:grid;gap:12px}.accordion-item{overflow:hidden}.accordion-header{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;cursor:pointer;font-weight:900}.accordion-body{display:none;padding:0 20px 18px 20px;border-top:1px solid var(--line)}.accordion-item.open .accordion-body{display:block}.chev{transition:.2s}.accordion-item.open .chev{transform:rotate(180deg)}
+    code{display:block;white-space:pre-wrap;word-break:break-word;background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:16px;padding:14px;color:#e8fbff;font-size:13px}ul{margin:8px 0 0 18px;color:var(--muted)}li{margin:7px 0}.small{font-size:13px}.footer{margin-top:34px;color:var(--muted);font-size:13px}
+    @media(max-width:900px){.g2,.g3,.g4{grid-template-columns:1fr}h2{font-size:26px}.hero{padding:28px}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <span class="eyebrow">Zyoin Group · Deep Search Talent Intelligence · Lyzr</span>
+    <h1>Lyzr hiring map: beyond basic company search</h1>
+    <p>
+      This version maps Lyzr as a <strong>production-grade enterprise agent infrastructure company</strong>, not a generic GenAI startup.
+      The target market is built around <strong>ex-founders, founding engineers, extreme IC product engineers, agent infra builders,
+      AI evaluation/observability engineers, forward-deployed AI engineers, voice AI specialists, and cloud/SRE platform talent</strong>.
+    </p>
+  </section>
+
+  <section>
+    <h2>1. What Lyzr is actually hiring for right now</h2>
+    <div class="grid g4">
+      <div class="card"><div class="label">Core platform</div><div class="metric">Agent runtime</div><p>Runtime, orchestration, memory, tool execution and guardrails for real-world AI systems.</p></div>
+      <div class="card"><div class="label">Product engineering</div><div class="metric">Full-stack</div><p>Core agent engine, UI, cloud infra, builder experience and real enterprise workflows.</p></div>
+      <div class="card"><div class="label">Applied AI</div><div class="metric">RAG + evals</div><p>Agent orchestration, RAG, LLM optimization, accuracy, observability, security and enterprise reliability.</p></div>
+      <div class="card"><div class="label">Infra / voice</div><div class="metric">Latency</div><p>DevOps/SRE, multi-cloud, Terraform/Python, plus real-time voice AI where latency matters.</p></div>
+    </div>
+    <div class="callout">
+      <strong>Correction to the earlier search:</strong> a better Lyzr map should not be “AI startups in India”.
+      It should be <strong>agent runtime + orchestration + evals + sandboxed execution + enterprise workflow automation + founder-energy talent</strong>.
+    </div>
+  </section>
+
+  <section>
+    <h2>2. Public-signal read: where Lyzr seems comfortable hiring from</h2>
+    <div class="grid g3">
+      <div class="card">
+        <h3 class="good">Founder / founding engineer pattern</h3>
+        <p>Public snippets show Lyzr talent with ex-founder, founding engineer and founder’s office backgrounds. This suggests Lyzr values ownership and ambiguity tolerance more than only brand pedigree.</p>
+        <span class="pill">Ex-founder</span><span class="pill">Founding engineer</span><span class="pill">Founder’s office</span>
+      </div>
+      <div class="card">
+        <h3 class="blue">Non-obvious startup pools</h3>
+        <p>Visible backgrounds include smaller startups and domain products such as OpsVeda, CrypticOcean, CareFi, Zaggle, DataSpeaks, Teachafy Labs and Maverix-style founding roles.</p>
+        <span class="pill">Small startup</span><span class="pill">Product ownership</span><span class="pill">Cross-stack</span>
+      </div>
+      <div class="card">
+        <h3 class="violet">Infra + applied AI mix</h3>
+        <p>Lyzr’s open roles lean heavily toward agent orchestration, RAG, production reliability, platform architecture, AWS/cloud, WebSockets/SSE, Python/Go, Next.js and sandboxed execution.</p>
+        <span class="pill">Python</span><span class="pill">Go</span><span class="pill">Next.js</span><span class="pill">AWS</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>3. Talent persona map</h2>
+    <div class="grid g3">
+      <div class="card"><h3>🧨 The extreme IC product engineer</h3><p>Full-stack builder who can own agent UI, backend services, workflow builder, integrations, WebSockets/SSE and production deployment.</p><p><strong>Best pools:</strong> Appsmith, ToolJet, DhiWise, Devtron, Facets, Portkey, Hasura/PromptQL alumni.</p></div>
+      <div class="card"><h3>🧠 The agent infra engineer</h3><p>Works on runtime, orchestration, memory, tool execution, guardrails, observability, evals and safe execution.</p><p><strong>Best pools:</strong> Portkey, Maxim, TrueFoundry, FurtherAI, Giga, RagaAI, Aurva.</p></div>
+      <div class="card"><h3>🧳 The forward-deployed AI engineer</h3><p>Can sit between enterprise customer workflows and production AI agents, shipping real solutions under ambiguity.</p><p><strong>Best pools:</strong> FurtherAI, Giga, UnifyApps, Atomicwork, Kore.ai, Yellow.ai, Gnani.ai, Bolna.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>4. Interactive target company map</h2>
+    <p>Use filters during the meeting to show the client that we are not searching broadly — we are searching by system fit.</p>
+    <div class="toolbar">
+      <button class="filter-btn active" data-filter="all">All pools</button>
+      <button class="filter-btn" data-filter="agentinfra">Agent infra / evals</button>
+      <button class="filter-btn" data-filter="producteng">Product engineering</button>
+      <button class="filter-btn" data-filter="fde">Forward-deployed AI</button>
+      <button class="filter-btn" data-filter="voice">Voice / realtime</button>
+      <button class="filter-btn" data-filter="exfounder">Ex-founder pools</button>
+      <button class="filter-btn" data-filter="benchmark">Benchmark only</button>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Company / pool</th><th>Bucket</th><th>Why it fits Lyzr</th><th>Best roles</th><th>Talent bar</th><th>Pullability</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr class="company-row" data-cat="agentinfra"><td><strong>Portkey AI</strong><br><span class="pill">LLM gateway / observability</span></td><td>Agent infra / evals</td><td>Production AI gateway, observability, guardrails and governance. Very close to Lyzr’s production-agent stack.</td><td>Core platform, AI engineer, product engineer, SRE.</td><td><span class="score s-high">A</span></td><td><span class="score s-med">Medium</span></td><td>One of the strongest system-aligned India pools.</td></tr>
+          <tr class="company-row" data-cat="agentinfra"><td><strong>Maxim AI</strong><br><span class="pill">AI evals / observability</span></td><td>Agent infra / evals</td><td>AI evaluation and observability for product/engineering teams. Great for eval-minded agent builders.</td><td>Applied AI, evals, observability, product engineering.</td><td><span class="score s-high">A</span></td><td><span class="score s-med">Medium</span></td><td>Strong but likely competitive; target precisely.</td></tr>
+          <tr class="company-row" data-cat="agentinfra"><td><strong>TrueFoundry</strong><br><span class="pill">AI infra / deployment</span></td><td>Agent infra / evals</td><td>AI deployment, MLOps and infra workflows. Strong for production systems and enterprise deployment thinking.</td><td>Core platform, SRE, AI infra, solutions engineering.</td><td><span class="score s-high">A</span></td><td><span class="score s-med">Medium</span></td><td>Good senior IC and platform pool.</td></tr>
+          <tr class="company-row" data-cat="agentinfra"><td><strong>RagaAI</strong><br><span class="pill">AI testing / safety</span></td><td>Agent infra / evals</td><td>AI testing across LLM/CV/structured data; useful for reliability, safety and evaluation thinking.</td><td>AI engineer, QA for AI, evals, applied AI.</td><td><span class="score s-med">A-</span></td><td><span class="score s-high">High</span></td><td>Budget-realistic niche pool.</td></tr>
+          <tr class="company-row" data-cat="agentinfra"><td><strong>Aurva</strong><br><span class="pill">Data security / AI observability</span></td><td>Agent infra / evals</td><td>Security, access monitoring and AI observability. Useful where enterprise trust and governed agents matter.</td><td>Security-minded AI infra, platform, enterprise engineering.</td><td><span class="score s-med">A-</span></td><td><span class="score s-high">High</span></td><td>Good for security/compliance angle.</td></tr>
+          <tr class="company-row" data-cat="agentinfra"><td><strong>MeshDefend</strong><br><span class="pill">AI OS / enterprise data infra</span></td><td>Agent infra / evals</td><td>AI operating system for enterprise data infrastructure. Good overlap with governed enterprise agents.</td><td>Product engineer, platform, founder-office builders.</td><td><span class="score s-med">A-</span></td><td><span class="score s-high">High</span></td><td>Smaller, more pullable system-aligned pool.</td></tr>
+          <tr class="company-row" data-cat="fde"><td><strong>FurtherAI</strong><br><span class="pill">YC / insurance AI teammates</span></td><td>Forward-deployed AI</td><td>AI teammates for complex insurance workflows: submissions, audits, claims, portals and document-heavy operations.</td><td>Forward-deployed engineer, applied AI, solutions architect.</td><td><span class="score s-high">A</span></td><td><span class="score s-med">Medium</span></td><td>Excellent US-remote/India pool for agent workflow builders.</td></tr>
+          <tr class="company-row" data-cat="fde"><td><strong>Giga</strong><br><span class="pill">Enterprise AI support agents</span></td><td>Forward-deployed AI</td><td>Enterprise AI agents for complex support workflows, compliance and production resolution accuracy.</td><td>Applied AI, voice/realtime, FDE, enterprise solutions.</td><td><span class="score s-high">A+</span></td><td><span class="score s-low">Lower</span></td><td>Great benchmark and surgical pool; likely premium.</td></tr>
+          <tr class="company-row" data-cat="fde"><td><strong>UnifyApps</strong><br><span class="pill">Enterprise AI workflows</span></td><td>Forward-deployed AI</td><td>Enterprise app/workflow automation maps to Lyzr’s customer workflow requirements.</td><td>Product engineer, applied AI, solutions, product.</td><td><span class="score s-med">A-</span></td><td><span class="score s-med">Medium</span></td><td>Strong customer-workflow adjacency.</td></tr>
+          <tr class="company-row" data-cat="fde"><td><strong>Atomicwork</strong><br><span class="pill">AI employee support</span></td><td>Forward-deployed AI</td><td>AI-first enterprise support workflows, integrations and ITSM-style automation.</td><td>Applied AI, product, enterprise workflow engineers.</td><td><span class="score s-med">A-</span></td><td><span class="score s-med">Medium</span></td><td>Good for workflow/enterprise product roles.</td></tr>
+          <tr class="company-row" data-cat="voice"><td><strong>Bolna</strong><br><span class="pill">Voice AI agents</span></td><td>Voice / realtime</td><td>AI voice agents, real-time workflows and customer-facing automation.</td><td>AI voice engineer, applied AI, latency-sensitive product engineering.</td><td><span class="score s-med">A-</span></td><td><span class="score s-high">High</span></td><td>Very relevant to Lyzr’s AI Voice Engineer hiring.</td></tr>
+          <tr class="company-row" data-cat="voice"><td><strong>Gnani.ai</strong><br><span class="pill">Enterprise voice AI</span></td><td>Voice / realtime</td><td>Enterprise voice automation and speech AI; good for deployment maturity and latency-sensitive systems.</td><td>AI voice, solutions architect, applied AI.</td><td><span class="score s-med">B+</span></td><td><span class="score s-med">Medium</span></td><td>Screen for product engineering depth.</td></tr>
+          <tr class="company-row" data-cat="voice"><td><strong>ObserveAI / Skit.ai alumni</strong><br><span class="pill">Conversation intelligence</span></td><td>Voice / realtime</td><td>Voice, contact-center AI and production deployment experience.</td><td>AI voice, solutions, applied ML/NLP.</td><td><span class="score s-med">B+</span></td><td><span class="score s-med">Medium</span></td><td>Use alumni and startup-curious candidates.</td></tr>
+          <tr class="company-row" data-cat="producteng"><td><strong>Appsmith</strong><br><span class="pill">Open-source internal tools</span></td><td>Product engineering</td><td>Builder UI, developer workflows, open-source, integrations and full-stack product craft.</td><td>Product engineer, frontend, full-stack, UX-minded engineers.</td><td><span class="score s-high">A</span></td><td><span class="score s-med">Medium</span></td><td>Good for agent builder UI and workflow product.</td></tr>
+          <tr class="company-row" data-cat="producteng"><td><strong>ToolJet</strong><br><span class="pill">Builder tools</span></td><td>Product engineering</td><td>Low-code builder/platform experience. Good for composing workflows and technical UX.</td><td>Product engineer, frontend, full-stack.</td><td><span class="score s-med">A-</span></td><td><span class="score s-high">High</span></td><td>Strong budget-to-fit ratio.</td></tr>
+          <tr class="company-row" data-cat="producteng"><td><strong>DhiWise</strong><br><span class="pill">Developer productivity</span></td><td>Product engineering</td><td>Developer productivity and app-generation workflows; useful for builder surface roles.</td><td>Product engineer, frontend, full-stack.</td><td><span class="score s-med">B+</span></td><td><span class="score s-high">High</span></td><td>Good role-fit pool, screen for systems depth.</td></tr>
+          <tr class="company-row" data-cat="producteng"><td><strong>Devtron</strong><br><span class="pill">Kubernetes developer platform</span></td><td>Product engineering</td><td>Platform, CI/CD, Kubernetes, lifecycle management. Useful for cloud/SRE and core platform roles.</td><td>DevOps/SRE, platform, backend.</td><td><span class="score s-med">A-</span></td><td><span class="score s-med">Medium</span></td><td>Good for infra-heavy product engineers.</td></tr>
+          <tr class="company-row" data-cat="producteng"><td><strong>Facets.cloud</strong><br><span class="pill">DevOps platform</span></td><td>Product engineering</td><td>Infrastructure automation and platform workflows. Good for Lyzr DevOps/SRE and cloud platform needs.</td><td>SRE, platform, backend.</td><td><span class="score s-med">A-</span></td><td><span class="score s-med">Medium</span></td><td>Strong fit for multi-cloud/reliability hiring.</td></tr>
+          <tr class="company-row" data-cat="producteng"><td><strong>Hasura / PromptQL alumni</strong><br><span class="pill">API / data platform</span></td><td>Product engineering</td><td>API/data platform, AI/data query interfaces and high-quality developer tooling.</td><td>Platform, product engineer, backend, AI data workflows.</td><td><span class="score s-high">A</span></td><td><span class="score s-low">Lower</span></td><td>Alumni and startup-curious only; not core volume.</td></tr>
+          <tr class="company-row" data-cat="exfounder"><td><strong>Ex-founder pools: B2B AI SaaS</strong><br><span class="pill">Failed / paused / acqui-hired teams</span></td><td>Ex-founder pools</td><td>Best source for Lyzr-style founder-energy builders who can own product and customers.</td><td>Founder's office, product engineer, applied AI, APM.</td><td><span class="score s-high">A</span></td><td><span class="score s-high">High</span></td><td>Search by person, not company. High ROI.</td></tr>
+          <tr class="company-row" data-cat="exfounder"><td><strong>Antler / Entrepreneur First / Accel Starters alumni</strong><br><span class="pill">Founder networks</span></td><td>Ex-founder pools</td><td>Good for founders who shut down, pivoted, or want a high-agency IC/PM role.</td><td>Founder’s office, product, product engineer.</td><td><span class="score s-med">A-</span></td><td><span class="score s-high">High</span></td><td>Use LinkedIn Boolean around ex-founder + AI + Bengaluru.</td></tr>
+          <tr class="company-row" data-cat="benchmark"><td><strong>Sarvam AI</strong><br><span class="pill">Benchmark only</span></td><td>Benchmark</td><td>High-quality AI systems talent, but usually premium and less pullable.</td><td>AI engineer, platform, ML systems.</td><td><span class="score s-high">A+</span></td><td><span class="score s-low">Lower</span></td><td>Use for calibration, not volume.</td></tr>
+          <tr class="company-row" data-cat="benchmark"><td><strong>Postman platform talent</strong><br><span class="pill">Benchmark only</span></td><td>Benchmark</td><td>Excellent developer-platform and API product bar.</td><td>Product engineer, platform, GTM/solutions.</td><td><span class="score s-high">A+</span></td><td><span class="score s-low">Lower</span></td><td>Alumni only unless comp/scope is strong.</td></tr>
+          <tr class="company-row" data-cat="benchmark"><td><strong>Qdrant / vector DB remote talent</strong><br><span class="pill">Benchmark only</span></td><td>Benchmark</td><td>Good for vector retrieval, FDE and AI infra, but active talent may be hard to pull.</td><td>FDE, RAG, AI infra.</td><td><span class="score s-high">A</span></td><td><span class="score s-low">Lower</span></td><td>Use surgically.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>5. Role-wise shortlists</h2>
+    <div class="accordion">
+      <div class="accordion-item open"><div class="accordion-header"><span>⚙️ Core Platform Engineer</span><span class="chev">▾</span></div><div class="accordion-body"><p><strong>Start with:</strong> Portkey, TrueFoundry, Devtron, Facets.cloud, Hasura/PromptQL alumni, Maxim, FurtherAI.</p><p><strong>Screen for:</strong> orchestration, memory/state, tool execution, WebSockets/SSE, Python/Go, MongoDB, AWS, observability, sandbox boundaries.</p></div></div>
+      <div class="accordion-item"><div class="accordion-header"><span>🧠 AI Engineer / Applied AI</span><span class="chev">▾</span></div><div class="accordion-body"><p><strong>Start with:</strong> Maxim, RagaAI, Portkey, FurtherAI, Giga, Aurva, MeshDefend, Bolna.</p><p><strong>Screen for:</strong> RAG, evals, prompt chaining, function calling, structured outputs, enterprise reliability and AI observability.</p></div></div>
+      <div class="accordion-item"><div class="accordion-header"><span>🎙️ AI Voice Engineer</span><span class="chev">▾</span></div><div class="accordion-body"><p><strong>Start with:</strong> Bolna, Gnani.ai, ObserveAI alumni, Skit.ai alumni, Giga, Kore.ai/Yellow.ai voice-adjacent teams.</p><p><strong>Screen for:</strong> streaming audio, latency, turn-taking, ASR/TTS, interruption handling, voice UX, production support workflows.</p></div></div>
+      <div class="accordion-item"><div class="accordion-header"><span>🧩 Full Stack / Product Engineer</span><span class="chev">▾</span></div><div class="accordion-body"><p><strong>Start with:</strong> Appsmith, ToolJet, DhiWise, Portkey, ShopOS, Atomicwork, UnifyApps, ex-founder pools.</p><p><strong>Screen for:</strong> product ownership, builder UI, Next.js, Python/FastAPI, Node.js, customer workflow understanding and fast shipping.</p></div></div>
+      <div class="accordion-item"><div class="accordion-header"><span>☁️ DevOps / SRE</span><span class="chev">▾</span></div><div class="accordion-body"><p><strong>Start with:</strong> TrueFoundry, Facets.cloud, Devtron, Portkey, InfraCloud, cloud-native platform startups.</p><p><strong>Screen for:</strong> multi-cloud, Terraform, Python automation, observability, production resilience, incident handling and secure deployments.</p></div></div>
+      <div class="accordion-item"><div class="accordion-header"><span>🤝 Solutions Architect / Partner Solution Engineer</span><span class="chev">▾</span></div><div class="accordion-body"><p><strong>Start with:</strong> FurtherAI, Giga, Kore.ai, Yellow.ai, Portkey, TrueFoundry, UnifyApps, enterprise AI services/product hybrids.</p><p><strong>Screen for:</strong> customer workflow mapping, architecture, RAG/NLP depth, enterprise deployment, pre-sales credibility and demo-building.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>6. Better Boolean searches</h2>
+    <div class="grid g2">
+      <div class="card"><h3>Core platform / agent runtime</h3><code>("Core Platform Engineer" OR "Founding Engineer" OR "Platform Engineer" OR "Product Engineer")
+AND ("agent orchestration" OR "tool execution" OR "agent memory" OR "long-running tasks" OR "sandboxed execution" OR Firecracker OR E2B OR WebSockets OR SSE)
+AND (Python OR Go OR Next.js OR MongoDB OR AWS)
+AND (India OR Bengaluru OR Bangalore OR Remote)</code></div>
+      <div class="card"><h3>AI evals / observability</h3><code>("AI Engineer" OR "Applied AI Engineer" OR "ML Engineer" OR "Forward Deployed Engineer")
+AND (RAG OR evals OR "LLM observability" OR guardrails OR "prompt management" OR "function calling" OR "structured outputs")
+AND (Portkey OR Maxim OR TrueFoundry OR RagaAI OR Aurva OR FurtherAI OR Giga)</code></div>
+      <div class="card"><h3>Ex-founder builders</h3><code>(founder OR cofounder OR "ex-founder" OR "founding engineer" OR "founder's office")
+AND (AI OR GenAI OR "AI agent" OR workflow OR automation OR platform)
+AND (engineer OR product OR "full stack" OR backend)
+AND (Bengaluru OR Bangalore OR India OR Remote)</code></div>
+      <div class="card"><h3>Voice / realtime AI</h3><code>("AI Voice Engineer" OR "Voice AI" OR "Speech Engineer" OR "Conversational AI")
+AND (latency OR streaming OR ASR OR TTS OR "real-time" OR telephony OR "voice agent")
+AND (Bolna OR Gnani OR ObserveAI OR Skit OR Giga OR Kore OR Yellow)
+AND (India OR Bengaluru OR Remote)</code></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>7. What to tell the client</h2>
+    <div class="callout">
+      <p><strong>Zyoin Group view:</strong> Lyzr’s best hiring market is not a list of famous AI companies. It is a person-level market of <strong>founder-calibre builders, agent-infra ICs and forward-deployed AI engineers</strong>. We should search across small India AI infra teams, US-remote startups with India engineers, and ex-founder networks where candidates have already built product under ambiguity.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>8. Source notes</h2>
+    <div class="card small">
+      <ul>
+        <li>Lyzr public career pages: AI Engineer, Product Engineer, Core Platform Engineer, Full Stack Engineer, Front End Engineer, DevOps/SRE, AI Voice Engineer, Solutions Architect and APM roles.</li>
+        <li>Public profile snippets indicate Lyzr has hired or attracted people with ex-founder/founding engineer, small startup, crypto/wallet, fintech, cloud/SRE, AI/data and product-building backgrounds.</li>
+        <li>Target companies are selected for system alignment and pullability. Talent-bar labels are directional, not salary claims.</li>
+      </ul>
+    </div>
+  </section>
+
+  <p class="footer">Prepared by Zyoin Group as a client-facing deep-search talent intelligence note for Lyzr.</p>
+</div>
+<script>
+const buttons=document.querySelectorAll('.filter-btn');const rows=document.querySelectorAll('.company-row');
+buttons.forEach(btn=>{btn.addEventListener('click',()=>{buttons.forEach(b=>b.classList.remove('active'));btn.classList.add('active');const f=btn.dataset.filter;rows.forEach(r=>{if(f==='all'){r.classList.remove('hidden')}else{r.classList.toggle('hidden',r.dataset.cat!==f)}})})});
+document.querySelectorAll('.accordion-header').forEach(h=>{h.addEventListener('click',()=>{h.parentElement.classList.toggle('open')})});
+</script>
+</body>
+</html>
